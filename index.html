@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zahid Cargo - Package Tracking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+    <div class="content-wrapper">
+        <!-- Header -->
+        <header>
+            <div class="header-content">
+                <div class="logo-text">
+                    <h1>Zahid Cargo</h1>
+                    <p>Global Shipping Excellence</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Track Your Parcel</h2>
+                <p>Premium door-to-door delivery service across the globe. Your precious parcels, delivered with care and precision.</p>
+                <div class="badges">
+                    <div class="badge">
+                        <div class="badge-dot green"></div>
+                        <span>Real-time Tracking</span>
+                    </div>
+                    <div class="badge">
+                        <div class="badge-dot blue"></div>
+                        <span>Global Coverage</span>
+                    </div>
+                    <div class="badge">
+                        <div class="badge-dot purple"></div>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main>
+            <div class="container">
+                <div class="tracking-card">
+                    <h3>Check Your Package Status</h3>
+                    <p>Enter your tracking ID to see real-time updates</p>
+                    <form class="search-form" onsubmit="handleSearch(event)">
+                        <input 
+                            type="text" 
+                            id="trackingInput"
+                            class="search-input" 
+                            placeholder="e.g., ZAHID-A1B2C3D4"
+                            aria-label="Package Tracking ID"
+                        >
+                        <button type="submit" class="search-button">
+                            <span>Track Package</span>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="result-area" id="resultArea">
+                    <svg class="result-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                    <p>Your package tracking information will appear here</p>
+                    <p class="small">Enter a tracking ID above to get started</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Delivery Process Section -->
+        <section class="delivery-section">
+            <div class="delivery-content">
+                <h2>Our Delivery Process</h2>
+                <p>From warehouse to your doorstep, we ensure your parcels arrive safely and on time</p>
+                
+                <div class="process-grid">
+                    <div class="process-card">
+                        <div class="process-number">1</div>
+                        <div class="process-image-container">
+                            <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=800" alt="Warehouse Processing" class="process-image">
+                        </div>
+                        <h3>Warehouse Processing</h3>
+                        <p>Your parcels are carefully packaged and prepared for shipping in our state-of-the-art facility</p>
+                    </div>
+
+                    <div class="process-card">
+                        <div class="process-number">2</div>
+                        <div class="process-image-container">
+                            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800" alt="Global Shipping" class="process-image">
+                        </div>
+                        <h3>Global Shipping</h3>
+                        <p>Fast and reliable air or sea freight to deliver your package across continents</p>
+                    </div>
+
+                    <div class="process-card">
+                        <div class="process-number">3</div>
+                        <div class="process-image-container">
+                            <img src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=800" alt="Door-to-Door Delivery" class="process-image">
+                        </div>
+                        <h3>Door-to-Door Delivery</h3>
+                        <p>Our professional couriers ensure safe delivery right to your doorstep with a smile</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>Zahid Cargo</h2>
+                </div>
+                <p class="footer-text">
+                    © 2025 Zahid Cargo. Premium global shipping services for your precious parcels.
+                </p>
+                <button class="admin-button" onclick="showAdminMessage()">
+                    <span>Admin Team Access</span>
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="src/script.js"></script>
+</body>
+</html>
